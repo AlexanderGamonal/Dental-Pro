@@ -1,0 +1,8 @@
+{
+  "name": "DentalPro - Clínica Odontológica Moderna",
+  "description": "Una plataforma interactiva para servicios odontológicos que incluye asistente virtual con IA, gestión de citas y sección de comentarios.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
